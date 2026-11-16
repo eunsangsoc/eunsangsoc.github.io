@@ -136,6 +136,7 @@ img { max-width: 100%; display: block; }
 .theme h3 i { width: 8px; height: 8px; border-radius: 50%; background: var(--c); }
 .paper { padding: 16px 0; border-bottom: 1px solid var(--line); }
 .paper:last-child { border-bottom: 0; }
+.paper:has(+ .paper.xlist[hidden]) { border-bottom: 0; }
 .paper .title { font: 500 17px/1.4 var(--serif); margin: 0 0 4px; }
 .paper .meta { font-size: 14px; color: var(--ink-2); margin: 0; }
 .tag {
